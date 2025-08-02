@@ -86,7 +86,7 @@ with col3:
         locations="iso_alpha",
         color= "Country/Region",
         hover_name= "Country/Region",
-        color_continuous_scale=px.colors.sequential.Plasma,
+        color_continuous_scale=px.colors.sequential.Viridis,
         title= "Global Total COVID-19 Cases",
         width=600,
         height= 400
@@ -99,7 +99,7 @@ with col4:
         locations= "iso_alpha",
         color = "Country/Region",
         hover_name= "Country/Region",
-        color_continuous_scale=px.colors.sequential.Plasma,
+        color_continuous_scale=px.colors.sequential.Magma,
         title = "Global Total COVID-19 Deaths",
         width= 600,
         height=400
