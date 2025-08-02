@@ -1,3 +1,5 @@
+from idlelib.debugobj import dispatch
+
 import streamlit as st
 import pandas as pd
 import altair as alt
@@ -106,3 +108,6 @@ with col4:
     )
     st.plotly_chart(fig_cases , use_container_width=True)
 
+
+st.subheader("Filtered Table")
+st.dataframe(filter_df[["Country/Region" ,"Population", "TotalCases","TotalDeaths","iso_alpha"]],use_container_width=True)
